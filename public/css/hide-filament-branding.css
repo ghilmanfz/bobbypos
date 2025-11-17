@@ -1,0 +1,52 @@
+/* Hide Filament branding and promotional content */
+
+/* Hide main branding header */
+.filament-main-brand,
+.fi-brand,
+[data-testid="brand"] {
+    display: none !important;
+}
+
+/* Hide sidebar brand/logo */
+.filament-sidebar-brand,
+.fi-sidebar-brand {
+    display: none !important;
+}
+
+/* Hide any documentation or GitHub links */
+.filament-sidebar-footer,
+.fi-sidebar-footer {
+    display: none !important;
+}
+
+/* Hide promotional banners */
+.filament-banner,
+.fi-banner,
+.filament-promotion,
+[class*="promotion"],
+[class*="documentation"] {
+    display: none !important;
+}
+
+/* Hide any footer branding */
+.filament-footer-brand,
+.fi-footer-brand {
+    display: none !important;
+}
+
+/* Adjust sidebar spacing */
+.filament-sidebar {
+    padding-top: 1rem !important;
+}
+
+/* Hide any external links in footer */
+.filament-footer a[href*="filamentphp.com"],
+.filament-footer a[href*="github.com"] {
+    display: none !important;
+}
+
+/* Hide made with Filament text */
+.filament-footer .text-gray-500,
+.fi-footer .text-gray-500 {
+    display: none !important;
+}
